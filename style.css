@@ -1,0 +1,32 @@
+body{
+    margin: 0;
+}
+.container {
+    max-width: 50vw;
+    margin: 0 auto;
+    border-left: 1px solid;
+    border-right: 1px solid;
+    padding: 20px;
+    min-height: 100vh;
+    border: 1px solid grey;
+}
+#heading {
+    margin-top: 0;
+}
+.img {
+    display: block;
+    width: 400px;
+    margin: 0;
+}
+.figure {
+    margin: 0 auto 0 30px;
+}
+.menu table, .menu th,.menu td {
+    border: 1px solid black;
+}
+.hours table{
+    margin-bottom: 10px;
+}
+.hours table, .hours table td, .hours table th {
+    border: 1px solid black;
+}

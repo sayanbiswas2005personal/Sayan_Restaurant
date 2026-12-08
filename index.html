@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sayan's Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container" id="top">
+        <h1 id="heading">Welcome to Sayan's restaurant</h1>
+        <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#hours">Store hours</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+        <figure class="figure">
+            <img src="/images/landing_page_food_image.webp" alt="" class="img">
+            <figcaption>
+                Bengali Thali
+            </figcaption>
+        </figure>
+        <hr>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                We serve authentic Bengali dishes made with fresh ingredients.
+                Our recipes bring traditional flavors to every meal.
+                Join us for warm hospitality and delicious food.
+            </p>
+            <section id="tradition">
+                <details>
+                    <summary>History of Bengali Cuisine</summary>
+                    <p>
+                        Bengali cuisine has a rich history influenced by
+                        its culture, rivers and agriculture. Rice, fish and
+                        traditional spices are essential parts of Bengali food.
+                    </p>
+                    <a href="https://en.wikipedia.org/wiki/Bengali_cuisine" target="_blank">
+                        Read more on Wikipedia
+                    </a>
+                </details>
+            </section>
+        </section>
+        <hr>
+        <section class="menu" id="menu">
+            <h2>Our Menu</h2>
+            <table>
+                <tr>
+                    <th colspan="3">Our Dishes</th>
+                </tr>
+                <tr>
+                    <th>Dish Name</th>
+                    <th>Cost</th>
+                    <th>Quantity</th>
+                </tr>
+                <tr>
+                    <td>Chicken Biryani</td>
+                    <td>₹180</td>
+                    <td>2 Pieces</td>
+                </tr>
+                <tr>
+                    <td>Bengali Thali</td>
+                    <td>₹150</td>
+                    <td>1 Plate</td>
+                </tr>
+                <tr>
+                    <td>Aloo Posto</td>
+                    <td>₹80</td>
+                    <td>1 Bowl</td>
+                </tr>
+                <tr>
+                    <td>Fish Curry</td>
+                    <td>₹120</td>
+                    <td>2 Pieces</td>
+                </tr>
+                <tr>
+                    <td>Chicken Fry</td>
+                    <td>₹100</td>
+                    <td>3 Pieces</td>
+                </tr>
+                <tr>
+                    <td colspan="2">Water Bottle</td>
+                    <td>1 Bottle - ₹10</td>
+                </tr>
+            </table>
+            <p><a href="#top">Go back to top</a></p>
+        </section>
+        <hr>
+        <section id="hours" class="hours">
+            <h2>Store Hours</h2>
+            <table>
+                <tr>
+                    <th colspan="3">Our Serving Hours</th>
+                </tr>
+                <tr>
+                    <th>Session</th>
+                    <th>Time</th>
+                    <th>Available Foods</th>
+                </tr>
+                <tr>
+                    <td>Morning</td>
+                    <td>9:30 AM - 12:30 PM</td>
+                    <td>Rice, Dal, Aloo Posto, Fish Curry</td>
+                </tr>
+                <tr>
+                    <td>Afternoon</td>
+                    <td>1:30 PM - 5:30 PM</td>
+                    <td>Chicken Biryani, Bengali Thali, Chicken Fry</td>
+                </tr>
+                <tr>
+                    <td>Evening</td>
+                    <td>6:30 PM - 10:30 PM</td>
+                    <td>All Menu Items Available</td>
+                </tr>
+            </table>
+            <a href="#top">Go back to top</a>
+        </section>
+        <hr>
+        <section id="contact" class="contact">
+            <h2>Contact Us</h2>
+            <form action="#" method="post" style="margin-bottom: 10px;">
+                <fieldset>
+                    <legend>Send Us a Message</legend>
+                    <p>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </p>
+                    <p>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </p>
+                    <p>
+                        <label for="message">Your Message:</label>
+                        <br>
+                        <textarea id="message" name="message" rows="5" cols="30"
+                            placeholder="Write your message here..." required></textarea>
+                    </p>
+                </fieldset>
+                <button type="submit">Send</button>
+                <button type="reset">Reset</button>
+            </form>
+            <a href="#top">Go back to top</a>
+        </section>
+        <hr>
+        <footer>
+            <address>
+                Paltashpur, Anusha Apartment,<br>
+                Kolkata, West Bengal - 700001,<br>
+                India.
+            </address>
+            <p>
+                Copyright &copy; 2026 Sayan's Restaurant.
+                All Rights Reserved.
+            </p>
+            <p>
+                <a href="#top">Back to Top</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
